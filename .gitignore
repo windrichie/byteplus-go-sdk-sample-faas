@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Environment variables (do not commit secrets)
+.env
+.env.*
+
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Optional editor settings
+.vscode/
+.idea/
